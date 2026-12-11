@@ -21,6 +21,12 @@ replace CI, the D4 Windows run, owner confirmation or the merge queue.
 | [agent-cloud](experts/agent-cloud/) | baileyrd/agent_cloud | agent_cloud, self-hosted Kata microVM sandboxes for agents (benched on 2 field-found cases) |
 | [general](experts/general/) | Rusty-Mill/rusty_mill | fallback for PRs outside every domain |
 
+## Capabilities
+
+- `expert-reviewers`: Domain-expert reviewer agent prompts for specific codebases
+- `prompt-bench`: Benchmarks prompt changes against frozen review cases
+- `prompt-sync`: Delivers approved prompts to target repositories
+
 ## Layout
 
 ```
